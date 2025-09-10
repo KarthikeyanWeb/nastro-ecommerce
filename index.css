@@ -1,0 +1,64 @@
+*{
+
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    
+}
+
+
+  body::-webkit-scrollbar {
+    width: 0; 
+  }
+  
+
+  .offer-bar{
+
+    background-color: #1D232C;
+    color: #E2E1E1;
+    text-align: center;
+    padding: 5px;
+    font-size: 29px;
+  }
+
+  .navbar{
+
+     display: flex;
+     flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    margin-left: 20px;
+  }
+
+  .nav-list{
+
+    display: flex;
+    margin-right: 70px;
+    gap: 105px;
+  }
+
+
+  a{
+
+  text-decoration: none;
+   color: #1d232c;
+
+  }
+
+    a:hover{
+
+  text-decoration: underline;
+  cursor: pointer;
+  
+
+  }

@@ -88,22 +88,56 @@ margin-top: 5px;
     border-radius: 5px;
   }
 
-  .carousel{
+  /*Slider*/
 
-  position: relative;
-  }
+.slider{
+    overflow: hidden;
+    display: flex;
+    width: 100%;
+    position: relative;
+    
+    border-radius: 5px;
 
-  .slider-content{
+}
 
+.slider-image-container{
+    display: flex;
+    transition: 2s;
+}
+
+.slider-image{
+    width: 100vw;
+}
+
+.slider-left-button{
+    position: absolute;
+    top: 35%;
+    left: 5%;
+    z-index: 1;
+     cursor: pointer;
+}
+
+.slider-left-button i{
+    font-size: 10vw;
+    
+}
+.slider-right-button{
+    position: absolute;
+    top: 35%;
+    right: 5%;
+    cursor: pointer;
+}
+.slider-right-button i{
+    font-size: 10vw;
+}
+.slider-content{
     position: absolute;
     color: white;
     text-align: center;
      width: 100%;
      top: 20%;
-    
-  }
-
- .slider-content h1{
+}
+.slider-content h1{
     font-size: 5vw;
 }
 .slider-content button{
@@ -115,33 +149,6 @@ margin-top: 5px;
    color: #1D232C;
 }
 
-
-.slider-left-button{
-
-   position: absolute;
-    top: 35%;
-    left: 5%;
-    z-index: 1;
-    cursor: pointer;
-}
-
-.slider-left-button i{
-    font-size: 10vw;
-    
-}
-
-.slider-right-button{
-
-   position: absolute;
-    top: 35%;
-    right: 5%;
-    cursor: pointer;
-}
-
-.slider-right-button i{
-    font-size: 10vw;
-    
-}
 
 /* Brands*/
 .brands{
@@ -281,14 +288,17 @@ margin-top: 5px;
 
  /* Scroll Animate */
 
- .initial-scroll-animate{
-   
-    transition: 3s;
- }
+.initial-scroll-animate {
+  opacity: 0;
+  transform: translateY(50px); /* slide from bottom */
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
 
- .reveal-scroll-animate{
-    opacity: 0;
- }
+.initial-scroll-animate.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 
  .limited-offer{
 

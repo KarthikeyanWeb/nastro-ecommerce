@@ -10,16 +10,25 @@ close_btn.addEventListener("click",function(){
 })
 
 
+var sideNavMenu=document.querySelector(".navbar-menu-toggle")
+var sidenavbar = document.querySelector(".side-navbar")
+sideNavMenu.addEventListener("click",function(){
+   
+    sidenavbar.style.marginLeft="0px"
+})
+
+document.getElementById("side-navbar-close").addEventListener("click",()=>{
+    document.querySelector(".side-navbar").style.marginLeft = "-60%"
+})
+
 var sliderleftbutton = document.getElementById("slider-left-activate")
 var sliderrightbutton =document.getElementById("slider-right-activate")
 var sliderimage= document.querySelector(".slider-image-container")
 var slidermargin=0
 
-console.log(sliderleftbutton)       
+// console.log(sliderleftbutton)       
 
-sliderrightbutton.addEventListener("click",
-
-function(){
+sliderrightbutton.addEventListener("click",function(){
     slidermargin=slidermargin+100
 
     if(slidermargin>200)
@@ -34,9 +43,7 @@ function(){
 }
 )
 
-sliderleftbutton.addEventListener("click",
-
-function(){
+sliderleftbutton.addEventListener("click",function(){
 
     if(slidermargin==0)
     {
@@ -86,3 +93,5 @@ likebuttons.forEach((btn)=>{
   }, { threshold: 0.2 }); // 20% visible
 
   reveals.forEach(el => observer.observe(el));
+
+
